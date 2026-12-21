@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex 原生编排"
+  short_description: "按任务依赖调度原生子代理，自动选择模型并隔离并行改动"
+  default_prompt: "使用 $codex-orchestration 完成任务并验证整合结果。"
