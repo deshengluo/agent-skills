@@ -1,0 +1,4 @@
+interface:
+  display_name: "异构盲审"
+  short_description: "用不同模型家族在全新只读工作区独立审查最终差异与契约"
+  default_prompt: "使用 $heterogeneous-blind-review 对本次最终改动执行异构盲审。"
