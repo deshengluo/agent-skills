@@ -1,0 +1,4 @@
+interface:
+  display_name: "开发约定"
+  short_description: "所有软件开发项目通用的开发、排障、验证、Git 安全与交付约定"
+  default_prompt: "使用 $dev-conventions 按个人开发约定完成任务并汇报验证结果。"
