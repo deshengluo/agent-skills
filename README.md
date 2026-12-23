@@ -10,9 +10,19 @@
 
 ## 在 Codex Desktop 中安装
 
-打开需要使用技能的项目，将下面这段话发给 Codex。只需要一个技能时，只保留对应名称。
+打开需要使用技能的项目，把对应提示词发给 Codex。每段提示词只安装一个技能，目标位置为当前项目根目录的 `.agents/skills/`。
 
-> 请从 https://github.com/deshengluo/agent-skills 仓库的 main 分支，用 Git 方式把 codex-orchestration、heterogeneous-blind-review 和 dev-conventions 安装到当前项目根目录的 .agents/skills/ 下。跳过已安装的技能，检查每个技能目录中的 SKILL.md 是否存在。
+**安装 codex-orchestration**
+
+> 从 `deshengluo/agent-skills` 的 `main` 分支用 Git 安装 `codex-orchestration` 到 `.agents/skills/`。已存在则跳过，最后检查 `SKILL.md` 并报告结果。
+
+**安装 heterogeneous-blind-review**
+
+> 从 `deshengluo/agent-skills` 的 `main` 分支用 Git 安装 `heterogeneous-blind-review` 到 `.agents/skills/`。已存在则跳过，最后检查 `SKILL.md` 并报告结果。
+
+**安装 dev-conventions**
+
+> 从 `deshengluo/agent-skills` 的 `main` 分支用 Git 安装 `dev-conventions` 到 `.agents/skills/`。已存在则跳过，最后检查 `SKILL.md` 并报告结果。
 
 安装完成后重启 Codex Desktop，重新打开项目并新建会话。
 
